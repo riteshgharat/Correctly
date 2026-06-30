@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Sleek black background -->
+  <rect width="100" height="100" fill="#000000" />
+  
+  <!-- Threads-style dynamic vector logo -->
+  <path
+    d="M 55,45 C 55,56 42,56 42,48 C 42,40 52,40 55,45 C 58,50 60,62 52,66 C 42,70 32,62 32,48 C 32,30 44,24 54,24 C 68,24 72,38 72,50 C 72,66 58,74 44,74 C 34,74 26,68 22,62"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
